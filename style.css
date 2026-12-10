@@ -1,50 +1,56 @@
+/* Remove margens e espaçamentos padrão do navegador e facilita o cálculo de tamanhos */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+/* Estiliza o fundo da página e centraliza o cartão no meio da tela */
 body {
   margin: 0;
-  min-height: 100vh;
+  min-height: 100vh; /* Ocupa 100% da altura da tela */
   display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #1f1624;
+  align-items: center; /* Centraliza na vertical */
+  justify-content: center; /* Centraliza na horizontal */
+  background: #1f1624; /* Cor de fundo roxo bem escuro */
   font-family: Arial, sans-serif;
-  color: #fff;
+  color: #fff; /* Texto branco */
   text-align: center;
 }
 
+/* Estilo do cartão central */
 .box {
   max-width: 450px;
   margin: 16px;
   padding: 32px;
-  background: #2d2035;
-  border-radius: 20px;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  background: #2d2035; /* Cor de fundo do cartão */
+  border-radius: 20px; /* Cantos arredondados */
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35); /* Sombra suave */
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
+/* Estilo do botão inicial */
 button {
-  background: hsl(278, 98%, 32%);
+  background: hsl(311, 98%, 32%); /* Cor rosa/magenta escuro */
   color: #fff;
   border: none;
   padding: 14px 24px;
   font-size: 16px;
-  border-radius: 999px;
-  cursor: pointer;
-  transition: transform 0.2s ease, background 0.2s ease;
+  border-radius: 999px; /* Deixa o botão totalmente arredondado */
+  cursor: pointer; /* Mostra a mãozinha ao passar o mouse */
+  transition: transform 0.2s ease, background 0.2s ease; /* Suaviza o efeito hover */
   margin-top: 16px;
 }
 
+/* Efeito quando o mouse passa por cima do botão */
 button:hover {
-  background: hsl(278, 98%, 42%);
-  transform: scale(1.04);
+  background: hsl(300, 98%, 42%); /* Muda para um tom mais claro */
+  transform: scale(1.04); /* Aumenta levemente o tamanho */
 }
 
+/* Área da surpresa: começa invisível (display: none) */
 #conteudoSurpresa {
   display: none;
   flex-direction: column;
@@ -53,22 +59,28 @@ button:hover {
   width: 100%;
 }
 
+/* Tamanho visual da área do desenho */
 canvas {
   max-width: 100%;
   width: 280px;
   height: 280px;
 }
 
+/* Mensagem de texto: começa transparente (opacity: 0) */
 .mensagem {
   color: #ffe4e6;
   font-size: 1.2rem;
   margin-top: 15px;
   opacity: 0;
-  transition: opacity 2s ease-in;
-  text-shadow: 0 0 12px rgba(255, 40, 40, 0.8);
+  transition: opacity 2s ease-in; /* Faz o texto aparecer devagar em 2 segundos */
+  text-shadow: 0 0 12px rgba(255, 40, 40, 0.8); /* Brilho vermelho ao redor das letras */
   line-height: 1.6;
 }
 
+/* Classe adicionada pelo JavaScript para tornar a mensagem visível */
+.mensagem.visivel {
+  opacity: 1;
+}
 .mensagem.visivel {
   opacity: 1;
 }

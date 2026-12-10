@@ -1,18 +1,25 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!DOCTYPE html> <!-- Informa ao navegador que este é um documento HTML5 -->
+<html lang="pt-BR"> <!-- Define o idioma da página como português do Brasil -->
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Uma surpresa para você</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8"> <!-- Permite acentos e caracteres especiais (ç, ã, é, emojis) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Faz a página se adaptar bem à tela do celular -->
+  <title>Uma surpresa para você</title> <!-- Título que aparece na aba do navegador -->
+  <link rel="stylesheet" href="style.css"> <!-- Conecta o arquivo de estilos (CSS) -->
 </head>
 <body>
+  <!-- Cartão principal centralizado na tela -->
   <div class="box">
     <h2>Tenho uma coisa para te dizer</h2>
+
+    <!-- Botão que, ao ser clicado, executa a função revelarSurpresa() do JavaScript -->
     <button id="btnSurpresa" onclick="revelarSurpresa()">Descubra o que é</button>
     
+    <!-- Área da surpresa (começa escondida pelo CSS e aparece após o clique) -->
     <div id="conteudoSurpresa">
+      <!-- Tela de desenho onde o coração animado será criado -->
       <canvas id="heartCanvas" width="400" height="400"></canvas>
+
+      <!-- Mensagem final que surge suavemente quando o desenho termina -->
       <div id="texto" class="mensagem">
         <p><strong>Eu te amo muito! ❤️</strong></p>
         <p>Não paro de pensar em você todos os dias.</p>
@@ -20,6 +27,7 @@
     </div>
   </div>
 
+  <!-- Conecta o arquivo JavaScript no final para garantir que o HTML já carregou -->
   <script src="script.js"></script>
 </body>
 </html>
