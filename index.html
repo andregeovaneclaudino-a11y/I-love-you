@@ -1,33 +1,32 @@
-<!DOCTYPE html> <!-- Informa ao navegador que este é um documento HTML5 -->
-<html lang="pt-BR"> <!-- Define o idioma da página como português do Brasil -->
-<head>
-  <meta charset="UTF-8"> <!-- Permite acentos e caracteres especiais (ç, ã, é, emojis) -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Faz a página se adaptar bem à tela do celular -->
-  <title>Uma surpresa para você</title> <!-- Título que aparece na aba do navegador -->
-  <link rel="stylesheet" href="style.css"> <!-- Conecta o arquivo de estilos (CSS) -->
-</head>
-<body>
-  <!-- Cartão principal centralizado na tela -->
-  <div class="box">
-    <h2>Tenho uma coisa para te dizer</h2>
+<!DOCTYPE html> <!-- Declara que este documento segue o padrão HTML5 -->
+<html lang="pt-BR"> <!-- Abre o documento HTML e define o idioma como português do Brasil -->
+<head> <!-- Cabeçalho: guarda configurações e links que não aparecem direto no corpo da página -->
+  <meta charset="UTF-8"> <!-- Define a codificação de caracteres para suportar acentos e emojis (como ❤️) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Garante escala correta em celulares e tablets -->
+  <title>Uma surpresa para você</title> <!-- Define o título exibido na aba do navegador -->
+  <link rel="stylesheet" href="style.css"> <!-- Liga este HTML ao arquivo externo de estilos "style.css" -->
+</head> <!-- Fecha o cabeçalho -->
 
-    <!-- Botão que, ao ser clicado, executa a função revelarSurpresa() do JavaScript -->
+<body> <!-- Corpo: contém tudo o que é renderizado visivelmente na tela -->
+  <div class="box"> <!-- Cartão central da página -->
+    <h2>Tenho uma coisa para te dizer</h2> <!-- Título de nível 2 exibido no topo do cartão -->
+
+    <!-- Botão com id "btnSurpresa"; ao clicar (onclick), executa a função revelarSurpresa() do JavaScript -->
     <button id="btnSurpresa" onclick="revelarSurpresa()">Descubra o que é</button>
     
-    <!-- Área da surpresa (começa escondida pelo CSS e aparece após o clique) -->
-    <div id="conteudoSurpresa">
-      <!-- Tela de desenho onde o coração animado será criado -->
+    <div id="conteudoSurpresa"> <!-- Contêiner da surpresa, inicialmente oculto via CSS -->
+      <!-- Área de desenho 2D com resolução interna de 400x400 pixels -->
       <canvas id="heartCanvas" width="400" height="400"></canvas>
 
-      <!-- Mensagem final que surge suavemente quando o desenho termina -->
-      <div id="texto" class="mensagem">
-        <p><strong>Eu te amo muito! ❤️</strong></p>
-        <p>Não paro de pensar em você todos os dias.</p>
-      </div>
-    </div>
-  </div>
+      <div id="texto" class="mensagem"> <!-- Bloco da mensagem final, inicialmente invisível (opacity: 0) -->
+        <p><strong>Eu te amo muito! ❤️</strong></p> <!-- Parágrafo com texto em negrito e emoji de coração -->
+        <p>Não paro de pensar em você todos os dias.</p> <!-- Segundo parágrafo da mensagem -->
+      </div> <!-- Fecha #texto -->
+    </div> <!-- Fecha #conteudoSurpresa -->
+  </div> <!-- Fecha .box -->
 
-  <!-- Conecta o arquivo JavaScript no final para garantir que o HTML já carregou -->
+  <!-- Carrega o arquivo JavaScript externo "script.js" ao final do body para o HTML já existir -->
   <script src="script.js"></script>
-</body>
-</html>
+</body> <!-- Fecha o corpo da página -->
+</html> <!-- Fecha o documento HTML -->
+<!--LINK https://andregeovaneclaudino-a11y.github.io/Faz-o-L-meu-amigo/ -->

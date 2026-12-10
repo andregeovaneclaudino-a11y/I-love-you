@@ -1,86 +1,83 @@
-/* Remove margens e espaçamentos padrão do navegador e facilita o cálculo de tamanhos */
+/* Seletor universal (*): aplica a todos os elementos da página */
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+  margin: 0; /* Remove a margem externa padrão dos elementos */
+  padding: 0; /* Remove o preenchimento interno padrão dos elementos */
+  box-sizing: border-box; /* Faz largura e altura incluírem borda (border) e preenchimento (padding) */
 }
 
-/* Estiliza o fundo da página e centraliza o cartão no meio da tela */
+/* Estiliza o corpo visível da página (body) */
 body {
-  margin: 0;
-  min-height: 100vh; /* Ocupa 100% da altura da tela */
-  display: flex;
-  align-items: center; /* Centraliza na vertical */
-  justify-content: center; /* Centraliza na horizontal */
-  background: #1f1624; /* Cor de fundo roxo bem escuro */
-  font-family: Arial, sans-serif;
-  color: #fff; /* Texto branco */
-  text-align: center;
+  margin: 0; /* Garante margem zero ao redor da página */
+  min-height: 100vh; /* Define altura mínima igual a 100% da altura da janela (viewport height) */
+  display: flex; /* Ativa o layout Flexbox para alinhar o conteúdo */
+  align-items: center; /* Centraliza os itens verticalmente */
+  justify-content: center; /* Centraliza os itens horizontalmente */
+  background: #1f1624; /* Define a cor de fundo roxo-escuro */
+  font-family: Arial, sans-serif; /* Define a fonte principal (Arial) e uma alternativa genérica sem serifa */
+  color: #fff; /* Define a cor padrão do texto como branco */
+  text-align: center; /* Centraliza os textos dentro de seus elementos */
 }
 
-/* Estilo do cartão central */
+/* Estiliza o cartão principal com a classe "box" */
 .box {
-  max-width: 450px;
-  margin: 16px;
-  padding: 32px;
-  background: #2d2035; /* Cor de fundo do cartão */
-  border-radius: 20px; /* Cantos arredondados */
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35); /* Sombra suave */
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  max-width: 450px; /* Limita a largura máxima do cartão a 450 pixels */
+  margin: 16px; /* Cria 16 pixels de espaço externo em todos os lados */
+  padding: 32px; /* Cria 32 pixels de espaço interno entre a borda e o conteúdo */
+  background: #2d2035; /* Define a cor de fundo do cartão */
+  border-radius: 20px; /* Arredonda os quatro cantos do cartão em 20 pixels */
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35); /* Adiciona sombra deslocada para baixo com desfoque e transparência */
+  display: flex; /* Usa Flexbox dentro do cartão */
+  flex-direction: column; /* Organiza os elementos internos em coluna (um abaixo do outro) */
+  align-items: center; /* Centraliza os elementos da coluna na horizontal */
 }
 
-/* Estilo do botão inicial */
+/* Estiliza todos os elementos <button> */
 button {
-  background: hsl(311, 98%, 32%); /* Cor rosa/magenta escuro */
-  color: #fff;
-  border: none;
-  padding: 14px 24px;
-  font-size: 16px;
-  border-radius: 999px; /* Deixa o botão totalmente arredondado */
-  cursor: pointer; /* Mostra a mãozinha ao passar o mouse */
-  transition: transform 0.2s ease, background 0.2s ease; /* Suaviza o efeito hover */
-  margin-top: 16px;
+  background: hsl(311, 98%, 32%); /* Define cor de fundo rosa/magenta escuro usando o modelo HSL */
+  color: #fff; /* Deixa o texto do botão branco */
+  border: none; /* Remove a borda padrão do botão */
+  padding: 14px 24px; /* Coloca 14px em cima/baixo e 24px nas laterais internas do botão */
+  font-size: 16px; /* Define o tamanho da fonte do botão em 16 pixels */
+  border-radius: 999px; /* Usa um valor alto para deixar as bordas em formato de pílula */
+  cursor: pointer; /* Muda o cursor para a mãozinha ao passar sobre o botão */
+  transition: transform 0.2s ease, background 0.2s ease; /* Suaviza mudanças de tamanho e cor em 0,2 segundo */
+  margin-top: 16px; /* Cria 16 pixels de distância acima do botão */
 }
 
-/* Efeito quando o mouse passa por cima do botão */
+/* Estado :hover: aplica quando o mouse está em cima do botão */
 button:hover {
-  background: hsl(300, 98%, 42%); /* Muda para um tom mais claro */
-  transform: scale(1.04); /* Aumenta levemente o tamanho */
+  background: hsl(300, 98%, 42%); /* Altera a cor de fundo para um tom mais claro e vibrante */
+  transform: scale(1.04); /* Aumenta levemente o tamanho do botão em 4% */
 }
 
-/* Área da surpresa: começa invisível (display: none) */
+/* Seleciona o elemento com id="conteudoSurpresa" */
 #conteudoSurpresa {
-  display: none;
-  flex-direction: column;
-  align-items: center;
-  margin-top: 20px;
-  width: 100%;
+  display: none; /* Esconde o bloco completamente e não ocupa espaço até ser ativado */
+  flex-direction: column; /* Quando exibido, organiza os filhos em coluna */
+  align-items: center; /* Centraliza os filhos na horizontal */
+  margin-top: 20px; /* Adiciona 20 pixels de espaço acima do bloco */
+  width: 100%; /* Faz o bloco ocupar 100% da largura disponível dentro de .box */
 }
 
-/* Tamanho visual da área do desenho */
+/* Estiliza o elemento <canvas> */
 canvas {
-  max-width: 100%;
-  width: 280px;
-  height: 280px;
+  max-width: 100%; /* Impede que o canvas ultrapasse a largura do contêiner pai */
+  width: 280px; /* Define a largura visual exibida na tela em 280 pixels */
+  height: 280px; /* Define a altura visual exibida na tela em 280 pixels */
 }
 
-/* Mensagem de texto: começa transparente (opacity: 0) */
+/* Estiliza elementos com a classe "mensagem" */
 .mensagem {
-  color: #ffe4e6;
-  font-size: 1.2rem;
-  margin-top: 15px;
-  opacity: 0;
-  transition: opacity 2s ease-in; /* Faz o texto aparecer devagar em 2 segundos */
-  text-shadow: 0 0 12px rgba(255, 40, 40, 0.8); /* Brilho vermelho ao redor das letras */
-  line-height: 1.6;
+  color: #ffe4e6; /* Define cor rosa bem claro para o texto da mensagem */
+  font-size: 1.2rem; /* Define o tamanho da fonte como 1,2 vez o tamanho base do documento (root em) */
+  margin-top: 15px; /* Cria 15 pixels de espaço acima da mensagem */
+  opacity: 0; /* Deixa o elemento totalmente transparente (invisível) inicialmente */
+  transition: opacity 2s ease-in; /* Faz a mudança de opacidade ocorrer suavemente em 2 segundos */
+  text-shadow: 0 0 12px rgba(255, 40, 40, 0.8); /* Cria um brilho vermelho suave ao redor das letras */
+  line-height: 1.6; /* Define a altura da linha como 1,6 vez o tamanho da fonte */
 }
 
-/* Classe adicionada pelo JavaScript para tornar a mensagem visível */
+/* Aplica quando o elemento tem AMBAS as classes "mensagem" e "visivel" */
 .mensagem.visivel {
-  opacity: 1;
-}
-.mensagem.visivel {
-  opacity: 1;
+  opacity: 1; /* Torna o elemento totalmente opaco (visível), ativando a transição de 2s */
 }
