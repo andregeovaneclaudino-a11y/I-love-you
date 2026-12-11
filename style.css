@@ -12,7 +12,7 @@ body {
   display: flex; /* Ativa o layout Flexbox para alinhar o conteúdo */
   align-items: center; /* Centraliza os itens verticalmente */
   justify-content: center; /* Centraliza os itens horizontalmente */
-  background: #1f1624; /* Define a cor de fundo roxo-escuro */
+  background: #71005e; /* Define a cor de fundo roxo-escuro */
   font-family: Arial, sans-serif; /* Define a fonte principal (Arial) e uma alternativa genérica sem serifa */
   color: #fff; /* Define a cor padrão do texto como branco */
   text-align: center; /* Centraliza os textos dentro de seus elementos */
@@ -23,7 +23,7 @@ body {
   max-width: 450px; /* Limita a largura máxima do cartão a 450 pixels */
   margin: 16px; /* Cria 16 pixels de espaço externo em todos os lados */
   padding: 32px; /* Cria 32 pixels de espaço interno entre a borda e o conteúdo */
-  background: #2d2035; /* Define a cor de fundo do cartão */
+  background: #71005e; /* Define a cor de fundo do cartão */
   border-radius: 20px; /* Arredonda os quatro cantos do cartão em 20 pixels */
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35); /* Adiciona sombra deslocada para baixo com desfoque e transparência */
   display: flex; /* Usa Flexbox dentro do cartão */
