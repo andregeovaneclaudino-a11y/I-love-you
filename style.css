@@ -12,7 +12,7 @@ body {
   display: flex; /* Ativa o layout Flexbox para alinhar o conteúdo */
   align-items: center; /* Centraliza os itens verticalmente */
   justify-content: center; /* Centraliza os itens horizontalmente */
-  background: #71005e; /* Define a cor de fundo roxo-escuro */
+  background: #970e80; /* Define a cor de fundo roxo-escuro */
   font-family: Arial, sans-serif; /* Define a fonte principal (Arial) e uma alternativa genérica sem serifa */
   color: #fff; /* Define a cor padrão do texto como branco */
   text-align: center; /* Centraliza os textos dentro de seus elementos */
